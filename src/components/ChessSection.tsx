@@ -22,8 +22,7 @@ const POSITIONS = {
 
 type Side = keyof typeof POSITIONS;
 
-// Off the clock. The other board. The chess.com profile link lives in
-// the Elsewhere section, not here.
+// Off the clock. The other board.
 export default function ChessSection() {
   const [side, setSide] = useState<Side>("white");
   const position = POSITIONS[side];

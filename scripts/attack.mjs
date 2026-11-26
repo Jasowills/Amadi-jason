@@ -172,7 +172,6 @@ const browser = await chromium.launch();
     "https://amadi-jason.vercel.app/",
     "https://github.com/jasowills",
     "https://www.linkedin.com/in/jason-amadi/",
-    "https://www.chess.com/member/jasowillls",
   ];
   const s9 = [];
   for (const url of targets) {

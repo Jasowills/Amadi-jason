@@ -48,7 +48,7 @@ const results = {};
   await page.context().close();
 }
 
-// The served llms.txt carries the confirmed handle.
+// The served llms.txt carries the confirmed links and no chess profile.
 {
   const page = await browser.newContext().then((c) => c.newPage());
   await page.goto(BASE, { waitUntil: "domcontentloaded" });
@@ -56,8 +56,7 @@ const results = {};
     return (await fetch(`${location.origin}/llms.txt`)).text();
   });
   results.llms = {
-    chessHandleOk: txt.includes("https://www.chess.com/member/jasowillls"),
-    staleHandleGone: !txt.includes("member/jasowills "),
+    chessLinkGone: !txt.includes("chess.com"),
     linkedinOk: txt.includes("https://www.linkedin.com/in/jason-amadi/"),
     markliteNote: txt.includes("Marklite"),
   };

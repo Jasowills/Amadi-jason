@@ -26,7 +26,7 @@ A quiet, writing-first engineering portfolio built around the idea that design d
 - Built with Vite, React 18, TypeScript, Tailwind CSS (being phased out in favor of plain CSS custom properties for this redesign), no backend. Vercel deployment via SPA rewrites.
 - Content lives in data files under `src/data` and markdown content under `src/content/notes`.
 - Legacy `/lab` section is being retired; genuine ADR content folds into `/notes/<slug>`, the SRE and system design catalog is dropped.
-- Chess.com profile link and LinkedIn URL are referenced from site config; several are still TODO.
+- LinkedIn URL is referenced from site config; several other URLs are still TODO.
 
 ## Capabilities and Constraints
 
@@ -54,7 +54,7 @@ Confirmed:
 
 Real content supplied by the owner in the rebuild brief: intro copy, five project one-liners and full descriptions (PRISM, TIDE, TRACE, Pulse, Sonar), five domains with lines, three ADR bodies (ADR-001 Postgres, ADR-002 monolith first, ADR-004 AKS), work history at Marklite, Freelance, and HNG Tech (as Frontend Developer), chess openings (Accelerated London as White, Caro-Kann as Black), and two FEN positions.
 
-Open decisions, not to be invented: LinkedIn URL, chess.com profile URL, Marklite company URL, TRACE stack (read from the repo if available, otherwise TODO), project repo and live URLs, canonical URL, and OG image handling.
+Open decisions, not to be invented: LinkedIn URL, Marklite company URL, TRACE stack (read from the repo if available, otherwise TODO), project repo and live URLs, canonical URL, and OG image handling.
 
 ## Product Principles
 
